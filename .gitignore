@@ -1,0 +1,7 @@
+/*
+/*/
+!.gitignore
+!README.md
+!pyproject.toml
+!formforge/
+**/__pycache__/
